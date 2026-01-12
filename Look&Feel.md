@@ -1,20 +1,21 @@
-# 🎨 Paleta de Colores
+# 🎨 Paletas de Colores
 
-| Color         | Código Hex | Uso                                    |
-|---------------|------------|----------------------------------------|
-| Azul oscuro   | #247BA0    | Fondo principal, botones importantes   |
-| Azul medio    | #70C1B3    | Fondos secundarios, hover de botones   |
-| Verde pastel  | #B2DBBF    | Tarjetas, banners suaves               |
-| Amarillo claro| #F3FFBD    | Destacados, alertas suaves             |
-| Rojo vibrante | #FF1654    | Call to action, errores, botones importantes |
+## 🌞 Tema Claro
+
+| 🎨 Color | 🔢 Hex | 📝 Uso |
+|-----------|--------|------------------|
+| 💙 Azul cielo suave  | `#A3D2CA` | Fondo principal, fresco y profesional |
+| 💚 Verde menta       | `#B5EAEA` | Tarjetas, botones secundarios         |
+| 💛 Amarillo pálido   | `#FFF3B0` | Alertas, llamadas a la acción         |
+| 🧡 Coral suave       | `#FFAAA7` | Botones importantes                    |
+| ⚪ Gris claro         | `#E8E8E8` | Fondos neutros, separadores           |
 
 ---
 
-# 🔤 Tipografía
+## 🔤 Tipografía Recomendada
 
-**Títulos:** `Poppins`  
+**✨ Títulos:** `Fjalla One`  
 > Para h1, h2, h3. Moderna, amigable y llamativa.
 
-**Texto normal:** `DM Sans`  
+**📝 Texto normal:** `Josefin Sans`  
 > Para párrafos, listas y botones secundarios. Legible y limpia.
-
