@@ -27,8 +27,8 @@ En la creació d'aquesta base de dades es pot observar que hi ha diferents taule
 
 * Project - Tag: D'aquesta interacció sorgeixen dues relacions addicionals:
 
-* * L'usuari que crea el projecte pot afegir-hi etiquetes; és una relació N:M, ja que molts projectes poden tenir diversos tags.
+1.  L'usuari que crea el projecte pot afegir-hi etiquetes; és una relació N:M, ja que molts projectes poden tenir diversos tags.
 
-* * El "partner" o els projectes que poden aparèixer al feed és Project_tags_partner. És la mateixa relació en els diferents projectes que es poden trobar: tots poden arribar a tenir un o diversos tags.
+2.  El "partner" o els projectes que poden aparèixer al feed és Project_tags_partner. És la mateixa relació en els diferents projectes que es poden trobar: tots poden arribar a tenir un o diversos tags.
 
 Tag amb si mateix (1:N): El tag pot generar tant les famílies professionals com els mateixos cicles. És a dir, primer es crea la família i, després, quan es crea el cicle, se li assigna la família creada anteriorment. Per això és 1:N, perquè una família té diversos cicles.
