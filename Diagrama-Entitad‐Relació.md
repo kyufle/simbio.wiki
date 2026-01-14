@@ -1,5 +1,5 @@
 
-<img width="1461" height="698" alt="Diagrama sin título drawio" src="https://github.com/user-attachments/assets/f04a85d0-d2b4-435a-ae9e-e4b4de904ce1" />
+<img width="1461" alt="Diagrama sin título drawio" src="https://github.com/user-attachments/assets/f04a85d0-d2b4-435a-ae9e-e4b4de904ce1" />
 
 # Descripció de la Base de Dades
 
