@@ -1,0 +1,1 @@
+![alt](<img width="1461" height="828" alt="imagen" src="https://github.com/user-attachments/assets/2b45e8af-9a7e-475a-8e60-cb85d79142d1" />)
